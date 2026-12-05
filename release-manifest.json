@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-05",
+  "skills": [
+    {
+      "repo": "deepseen-bailian",
+      "skillId": "deepseen-bailian",
+      "displayName": "无疆百炼",
+      "version": "1.5.2"
+    }
+  ],
+  "files": {
+    "skills/deepseen-bailian/agents/openai.yaml": "a8e7b2d02ff3c6380716c01c1718c6f2a5e79d24073f90ffebeefbd428781f22",
+    "skills/deepseen-bailian/CHANGELOG.md": "b9d330ae58e1ab8a61de2f954f82454a52c7e615c0e9b69c8ff49e0aed0ebe4c",
+    "skills/deepseen-bailian/LICENSE": "7546ed6a4ded023b253d616fb4ef8dbfa76783a3d3c797c828ce8adfc807d460",
+    "skills/deepseen-bailian/references/create-and-review.en.md": "69166e72f03254c38e6b9b2f1cf63abd6a7de695e56c0f5aef7854adc0a04222",
+    "skills/deepseen-bailian/references/create-and-review.md": "72f7a31ca9b30e5c3559ba64d9213ee8d99f9af43c3fcb40615917b770de4d45",
+    "skills/deepseen-bailian/references/examples.en.md": "570304527b55977d811e276d4feadde70fc7267bee7f3b8ed4a93ceec8b9d8b3",
+    "skills/deepseen-bailian/references/examples.md": "1c6f05cd0c404a2004fdf69d674a8ae20844a7eae30790a5a470162bebeb0da3",
+    "skills/deepseen-bailian/references/guide.en.md": "239ceb352eb1b1c1278eaf87eefef645169c65610a90b878992e5100993f7c26",
+    "skills/deepseen-bailian/references/guided-create.md": "b8af16e9194b9663c3e94115c1705819ddb6e730cae755e45e4182cfc0676ac9",
+    "skills/deepseen-bailian/references/live-trials.md": "49f7850ffaab2562c2ed3f6507fcca3ed4049bf5fe5a123a7ec0656110df2817",
+    "skills/deepseen-bailian/references/quality-checklist.en.md": "aa6ba668750faed0e3c55982a805732e0e32594af0b30a344b1f441812682808",
+    "skills/deepseen-bailian/references/quality-checklist.md": "7e51507d897d4c71775423c6044ccad9a95ba538270703efd5bf947f2631e691",
+    "skills/deepseen-bailian/references/six-check-review.en.md": "ef3cafd2be2cdcf81eddbf4475ab824270142ac466e8fb154b1b7d4ffa5f907c",
+    "skills/deepseen-bailian/references/six-check-review.md": "40ba73ec82db63e836e5bf272363f24d45dbd93a79ed49f945a406740a291ccc",
+    "skills/deepseen-bailian/references/skill-template.en.md": "088eb0563da366bdd0febc10872dbfeac2cdaf5b6fc85a0981b8d2431908eb32",
+    "skills/deepseen-bailian/references/skill-template.md": "20c0229a8fc4f908caa2177bcbd00893bf8768fc35f3613dc8e7a35e883ddcd1",
+    "skills/deepseen-bailian/references/use-evaluate-iterate.md": "aa008ef56cc3bfaeec6f418e51d63d856eabc3cd323617d58399fbe9a5a8000e",
+    "skills/deepseen-bailian/references/workflow-examples.en.md": "9f93d76e2a3c26fd148d3633d4837e47a9817fa73a4b72b3ddbcbfd8e63545b0",
+    "skills/deepseen-bailian/references/workflow-examples.md": "908b0c0fe9e2107fe834bf61d8e0d05c0aa5d06f6f05308e4c7cf4e605fcb64a",
+    "skills/deepseen-bailian/scripts/capture_trial.py": "dbacba89c1d9701b14eb03b1927602dd6da1890bcf4d9291020c3df874b2d485",
+    "skills/deepseen-bailian/scripts/run_skill_evals.py": "f2e9b5156b4584365c94264d94041df4a811bb9d932541e9f18ab5be85bfacd0",
+    "skills/deepseen-bailian/scripts/validate_skill.py": "63fe00934418f3087bdedc749f35949b15156150172e510185893372a154cda4",
+    "skills/deepseen-bailian/SKILL.en.md": "af1eb5b616bb872a89d239e32e8218ef9d7a6844f989a524faf155a7b5e6c90b",
+    "skills/deepseen-bailian/SKILL.md": "0f8df44d3a42210a49e8c9e1d0570126307a6105a04695833380947a7977ff78"
+  }
+}

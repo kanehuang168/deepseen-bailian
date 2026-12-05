@@ -14,3 +14,5 @@ CREATE guides adaptive questions; it is not a mandatory form.
 Use scores, weights and thresholds only when needed and supported. Mark absent information unconfirmed; a vague suggestion is not a fact. Reuse what the user already said and never present AI inference as their decision.
 
 Review actual actions, permissions and the responsibilities of model, code, runtime and people. Query the original task when acceptance is uncertain; mark unconnected capabilities as pending. Compare the same inputs against the old version or no skill. Cover normal, missing-information, negative and new cases; separately report static checks, synthetic runs, real tasks, independent review and production effects.
+
+For important iterations, use [live trials](live-trials.md); separate no-skill value checks from previous-version change checks. Keep all six CREATE aspects without adding mandatory interview rounds.

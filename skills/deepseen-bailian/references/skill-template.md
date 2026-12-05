@@ -32,8 +32,8 @@ description: 说明完成的任务、适用条件和不适用情况。
 缺资料时如何补问或继续；工具不可用、受理状态不明及权限不足时如何处理；列出不能做的事。
 ```
 
-方法、实例或模板过长时放 references 并在主文件中明确如何按需读取；脚本和外部服务仅按实际需要提供和验证。按 @references/quality-checklist.md 核查，示例参见 @references/examples.md。
+方法、实例或模板过长时放 references 并在主文件中明确如何按需读取；脚本和外部服务仅按实际需要提供和验证。按 [成品自检清单](quality-checklist.md) 核查，示例参见 [正反例](examples.md)。
 
 ## WorkBuddy 发布补充
 
-按平台要求补充版本、双语展示名和描述、作者及适用的示例；许可按实际权利填写，不凭空添加。
+按平台要求补 version、display_name、display_name_en、description_zh、description_en 与实际作者；许可和双语示例只按实际权利及需求提供。通用模板无需凭空填平台字段。

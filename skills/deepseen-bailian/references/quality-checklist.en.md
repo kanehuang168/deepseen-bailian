@@ -14,3 +14,7 @@ Check actual generated files and record pass, pending or not applicable with evi
 10. **Defaults and configuration:** mark unspecified statuses and sensitive-data choices unconfirmed; use data minimization without claiming prior user approval. Follow the user's requested format without requiring a permanent skill edit.
 
 Repair ordinary quality issues and retest. If a core business judgment is missing, preserve the draft and ask a specific question. Do not invent facts or claim a hypothesis is user-approved to pass the checklist.
+
+Check comparison kind, frozen input/environment, host trace and artifacts, and answer/holdout isolation using [live trials](live-trials.md). A script pass alone is not a quality gain; do not claim installation or activation without evidence.
+
+For patches, preserve existing source, format, unknown-value and business constraints. Check what each condition or negation applies to. Test a similar-looking case that should succeed; compliance with a new rule alone is not acceptance.
